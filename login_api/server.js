@@ -104,11 +104,6 @@ app.delete('/employees/:id', async (req, res) => {
 });
 
 
-//    let errors ={
-//       name: "Name must be at least 3 characters",
-//       join_year: "Join year must be 4 digits"
-//     }
-
 
 app.post('/employees', async (req, res) => {
     const { name, dept, join_year } = req.body;
